@@ -3,9 +3,13 @@ Welcome to my little corner of GitHub! I’m passionate about growing in my care
 
 
 🔹 Skilled in Power BI, MySQL, Excel, and Google Sheets for building interactive dashboards, data modeling, and analytics.
+
 🔹 Experienced in developing end-to-end BI solutions – from ETL to visualization – to drive data-driven decision-making.
+
 🔹 Worked on projects like Customer Churn Analysis, Supply Chain & Inventory Management, and HR Analytics using advanced DAX and SQL queries.
+
 🔹 Passionate about data storytelling, performance tracking, and business insights that improve efficiency and growth.
+
 
 📌 Certifications:
 
